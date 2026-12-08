@@ -1,0 +1,1 @@
+window.WAOULA_CONFIG = Object.freeze({supabaseUrl:"https://qhyyifqxdpfknzypbbxh.supabase.co",supabaseAnonKey:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFoeXlpZnF4ZHBma256eXBiYnhoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2NjM2NzQsImV4cCI6MjExMjIzOTY3NH0.7UCZJUk3M4pVHfQEBU2vhIRRBMcnj5D6OhXE9nwMkaI",paypalClientId:"",testMode:true});
